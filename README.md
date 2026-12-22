@@ -1,5 +1,7 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="SmileX — Full-stack engineer, AI integration" width="100%" />
+  <a href="https://www.smilex.top/">
+    <img src="https://www.smilex.top/github-banner.svg" alt="SmileX — Full-stack engineer, AI integration" width="100%" />
+  </a>
 </div>
 
 ### Full-stack engineer · AI integration
