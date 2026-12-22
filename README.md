@@ -42,7 +42,7 @@ Today I help teams **put AI to work inside the software they already run**: RAG 
 
 **AI** &nbsp; `LLM APIs` · `RAG pipelines` · `Embeddings` · `Evaluation` · `n8n workflows`
 
-**Domains** &nbsp; `ERP (real estate, telecom, healthcare)` · `OA` · `CRM` · `Internal management systems`
+**Domains** &nbsp; `ERP (telecom, real estate, pharma, express delivery)` · `OA` · `CRM` · `Internal management systems`
 
 ---
 
